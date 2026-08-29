@@ -4,7 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>JetPunkUI - Quiz World</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -17,33 +19,42 @@
 
     <main>
 
-        <!-- HOME / QUIZ LIST -->
         <section id="home-screen" class="screen">
+
             <h1>Quiz World</h1>
-            <p class="subtitle">Choose a quiz and start playing</p>
+
+            <p class="subtitle">
+                Choose a quiz and start playing
+            </p>
 
             <div class="search-box">
+
                 <input
                     type="text"
                     id="search-input"
                     placeholder="Search quizzes..."
                     autocomplete="off"
                 >
+
             </div>
 
             <div id="quiz-list" class="quiz-list"></div>
+
         </section>
 
-        <!-- QUIZ SCREEN -->
+
         <section id="quiz-screen" class="screen hidden">
 
             <button id="back-button" class="back-button">
                 ← Back to quizzes
             </button>
 
-            <h1 id="quiz-title">Countries of the World</h1>
+            <h1 id="quiz-title">
+                Countries of the World
+            </h1>
 
             <div class="quiz-info">
+
                 <div class="timer-box">
                     Time:
                     <span id="time">60</span>s
@@ -54,6 +65,7 @@
                     <span id="score">0</span> /
                     <span id="total">10</span>
                 </div>
+
             </div>
 
             <input
@@ -61,15 +73,11 @@
                 id="answer-input"
                 placeholder="Type an answer..."
                 autocomplete="off"
-                autofocus
             >
 
             <p id="message"></p>
 
-            <div
-                id="answer-grid"
-                class="answer-grid">
-            </div>
+            <div id="answer-grid" class="answer-grid"></div>
 
         </section>
 
@@ -84,5 +92,3 @@
 </body>
 </html>
 ```
-
-
